@@ -19,25 +19,6 @@ My toolkit continues to grow — but my focus stays on learning, experimentation
 - 🔗 Git & GitHub
 - 📈 Data-driven applications & AI integrations
 
-## 🚀 Featured Projects
-
-**1. Ola Fare Estimator**
-
-An ML-powered fare prediction application inspired by Ola/Uber, featuring regression models, dynamic pricing logic, and interactive maps.
-
-Tech: Python | Machine Learning | Streamlit | OpenStreetMap | Leaflet
-
-**2. Restaurant Revenue Predictor**
-
-A machine-learning application that predicts daily restaurant revenue using factors such as weather, local events, staffing, marketing spend, and order patterns.
-
-Tech: Python | Machine Learning | Streamlit | Pandas | Data Analysis
-
-**3. Multimodal Deepfake Detection**
-
-A deep-learning project focused on identifying manipulated media through multimodal analysis and computer vision techniques.
-
-Tech: Python | Deep Learning | Computer Vision | Artificial Intelligence
 
 ## 🌱 Current Focus
 
@@ -63,7 +44,7 @@ I'm always open to connecting with developers, collaborating on exciting project
 
 📫 **Email:** sreeharshithapittala@gmail.com   
 💼 **LinkedIn:** https://www.linkedin.com/in/sree-harshitha-pittala-0915952a7   
-🌐 **Portfolio:** 
+🌐 **Portfolio:** https://github.com/sreeharshitha864   
 
 🗣️ Open to collaboration, feedback, and exciting opportunities.
 
